@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: cloudwatch-demo
+
+logging:
+  level:
+    root: INFO
+    # We set our specific package to DEBUG so that logger.debug() calls show up in testing
+    com.example.cloudwatch_demo: DEBUG
